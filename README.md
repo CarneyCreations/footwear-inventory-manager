@@ -1,49 +1,101 @@
-# Asset Management System
+# Footwear Inventory Manager
 
-## Description
-- Produces asset reports and allows operations which edit the data, useful for companies which need to track and manage their products.
+![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![CLI](https://img.shields.io/badge/Interface-CLI-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 
-- Updates the system by exchanging data with a text file.
+A Python command-line application for managing retail footwear stock, tracking product SKUs, calculating inventory value, and generating restock invoices. Data is persisted locally via text file I/O (`inventory.txt`).
 
-<br>
-
-![Product_Inventory_Menu](https://user-images.githubusercontent.com/118828403/223706146-44777bf9-4f7c-48dc-a5f8-797c37fea9a0.jpg)
-
+---
 
 ## Features
-- Add a new product (style, product code, price, quantity) to the inventory.
 
-- Display all products logged in the system.
+* **Add Products:** Log new footwear styles into the system with country of origin, unique SKU code, unit price (£), and stock quantity.
+* **View All Inventory:** Display all recorded stock in a clean, formatted terminal table powered by `tabulate`.
+* **Automated Restocking & Invoicing:** Automatically identify the lowest-stocked product, order additional units, update `inventory.txt`, and generate a timestamped purchase invoice.
+* **Overstock Alerts:** Quickly detect the highest-quantity product in the warehouse to flag items for promotional sales.
+* **SKU Search:** Look up specific shoe details instantly using a product's SKU code.
+* **Stock Valuation:** Calculate and display the total monetary value of each product line across the inventory.
 
-- Ability to restock the product with the lowest quantity which produces an invoice of the new order.
+---
 
-- Prompts the user to list the product with the highest quantity on sale.
+## Preview
 
-- Displays the inventory value of each product.
+### 1. Inventory Menu
+![CLI terminal showing the numbered Inventory Menu options 1 through 6](assets/inventory-menu.png)
 
-![Product_Inventory_Restock](https://user-images.githubusercontent.com/118828403/223705695-c97eb3d0-dbcd-4036-9f5c-b39c50447dcc.jpg)
-![Product_Inventory_Restock_Invoice](https://user-images.githubusercontent.com/118828403/223705865-394b3990-fd6a-4e0e-af40-d46581f3725c.jpg)
+### 2. Automated Restock Prompt
+![CLI terminal prompting the user for restock quantity on Waffle Racer shoes](assets/restock-prompt.png)
 
-## How to install the file
-- To view this file, first you need to download and install the latest version of [Python](https://www.python.org/downloads/) and an IDE ([VSCode](https://code.visualstudio.com/download) or [PyCharm](https://www.jetbrains.com/pycharm/download/#section=mac) will work) to use it.
+### 3. Generated Restock Invoice
+![CLI terminal displaying a formatted restock invoice for 4 pairs of Waffle Racers totalling £508](assets/restock-invoice.png)
 
-- You can download my files for this program by clicking on [Download ZIP](https://github.com/CarneyCreations/product_inventory/archive/refs/heads/main.zip).
 
-- Locate the ZIP file on your computer and unzip it.
+---
 
-## Modules
-- Before using the file you will have to install the tabulate module.
+## Installation & Setup
 
-- Head to your terminal and type/copy and paste the following line:
+### Prerequisites
+* **Python 3.x** installed on your system ([Download Python](https:// www.python.org/downloads/))
+* A terminal or IDE such as VS Code or PyCharm
 
-```pip install tabulate```
+### 1. Clone or Download the Repository
+```bash
+git clone https://github.com/CarneyCreations/footwear-inventory-manager.git
+cd footwear-inventory-manager
+```
+*(Alternatively, click **Code** → **Download ZIP** on GitHub and extract the folder.)*
 
-If this does not work, check out this [install guide](https://blog.finxter.com/how-to-install-tabulate-in-python/) for more information.
+### 2. Set Up a Virtual Environment (Recommended)
+Create and activate a virtual environment so dependencies stay isolated:
+```bash
+# Create virtual environment
+python -m venv venv
 
-## Using the file
-- Open up the inventory.py program and run the program to reach the main menu. 
+# Activate on Windows:
+venv\Scripts\activate
 
-- From here you can navigate through the program which is self explanitory.
+# Activate on macOS/Linux:
+source venv/bin/activate
+```
+
+### 3. Install Dependencies
+Install the required packages (such as `tabulate`) from `requirements.txt`:
+```bash
+pip install -r requirements.txt
+```
+
+---
+
+## Usage
+
+1. Ensure `inventory.txt` is located in the same root directory as `main.py`.
+2. Run the application from your terminal:
+   ```bash
+   python main.py
+   ```
+3. Follow the on-screen **Inventory Menu** prompts (`1`–`6`) to manage your stock.
+
+---
+
+## Project Structure
+
+```text
+footwear-inventory-manager/
+├── assets/
+│   ├── inventory-menu.png
+│   ├── restock-prompt.png
+│   └── restock-invoice.png
+├── main.py                # Main application logic, Shoe class, and CLI menu
+├── inventory.txt          # Persistent CSV-style text database for shoe stock
+├── requirements.txt       # Python package dependencies
+├── test.csv               # Sample CSV data for testing
+├── test_inventory.txt     # Backup/sample inventory file for testing
+├── .gitignore             # Specifies files/folders ignored by Git (e.g., venv/)
+└── README.md              # Project documentation
+```
+
+---
 
 ## Credits
-Joshua Carney (CarneyCreations)
+
+Created by **Joshua Carney** ([CarneyCreations](https://github.com/CarneyCreations))
