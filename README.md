@@ -21,13 +21,13 @@ A Python command-line application for managing retail footwear stock, tracking p
 ## Preview
 
 ### 1. Inventory Menu
-![CLI terminal showing the numbered Inventory Menu options 1 through 6](assets/inventory-menu.png)
+![CLI terminal showing the numbered Inventory Menu options 1 through 6](assets/inventory-menu.jpg)
 
 ### 2. Automated Restock Prompt
-![CLI terminal prompting the user for restock quantity on Waffle Racer shoes](assets/restock-prompt.png)
+![CLI terminal prompting the user for restock quantity on Waffle Racer shoes](assets/restock-prompt.jpg)
 
 ### 3. Generated Restock Invoice
-![CLI terminal displaying a formatted restock invoice for 4 pairs of Waffle Racers totalling £508](assets/restock-invoice.png)
+![CLI terminal displaying a formatted restock invoice for 4 pairs of Waffle Racers totalling £508](assets/restock-invoice.jpg)
 
 
 ---
@@ -35,7 +35,7 @@ A Python command-line application for managing retail footwear stock, tracking p
 ## Installation & Setup
 
 ### Prerequisites
-* **Python 3.x** installed on your system ([Download Python](https:// www.python.org/downloads/))
+* **Python 3.x** installed on your system ([Download Python](https://www.python.org/downloads/))
 * A terminal or IDE such as VS Code or PyCharm
 
 ### 1. Clone or Download the Repository
@@ -82,9 +82,9 @@ pip install -r requirements.txt
 ```text
 footwear-inventory-manager/
 ├── assets/
-│   ├── inventory-menu.png
-│   ├── restock-prompt.png
-│   └── restock-invoice.png
+│   ├── inventory-menu.jpg
+│   ├── restock-prompt.jpg
+│   └── restock-invoice.jpg
 ├── main.py                # Main application logic, Shoe class, and CLI menu
 ├── inventory.txt          # Persistent CSV-style text database for shoe stock
 ├── requirements.txt       # Python package dependencies
